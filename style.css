@@ -1,0 +1,164 @@
+/* 全局自定义样式 - Vue 浅色模式 */
+
+/* Vue 主题色变量 */
+:root {
+  --vue-green: #42b883;
+  --vue-green-light: #42d392;
+  --vue-green-dark: #33a06f;
+  --vue-dark: #2c3e50;
+  --vue-gray: #476582;
+  --vue-bg: #ffffff;
+  --vue-bg-soft: #f9fafb;
+}
+
+/* 页面背景 - 浅色，不覆盖背景图 */
+.slidev-page:not([style*="background"]) {
+  background: var(--vue-bg);
+}
+
+/* 有背景图的页面添加暗色遮罩让文字更清晰 */
+.slidev-layout.cover {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.slidev-layout.cover h1,
+.slidev-layout.cover h2 {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+.slidev-layout.cover .opacity-50 {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* 布局背景透明 */
+.slidev-layout {
+  background: transparent;
+}
+
+/* 标题样式 - Vue 深色 */
+h1 {
+  color: #2c3e50 !important;
+  -webkit-text-fill-color: #2c3e50 !important;
+}
+
+/* 二级标题 */
+h2 {
+  color: #2c3e50 !important;
+}
+
+/* 三级标题 */
+h3 {
+  color: #42b883 !important;
+}
+
+/* 正文文字 */
+.slidev-layout {
+  color: var(--vue-dark);
+}
+
+/* 代码块样式 - 适配 Shiki */
+pre {
+  background: #fafafa !important;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px !important;
+  padding: 16px !important;
+}
+
+pre code {
+  background: transparent !important;
+}
+
+/* 内联代码 */
+code:not(pre code) {
+  background: rgba(66, 184, 131, 0.1);
+  color: #42b883;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* 表格样式 */
+table th {
+  background: var(--vue-green) !important;
+  color: #fff;
+}
+
+table td {
+  border-color: rgba(66, 184, 131, 0.3) !important;
+  color: var(--vue-dark);
+}
+
+table tr:hover td {
+  background: rgba(66, 184, 131, 0.08);
+}
+
+/* 列表项 */
+ul li, ol li {
+  border-left: 2px solid var(--vue-green);
+  padding-left: 12px;
+  margin-bottom: 8px;
+  color: var(--vue-dark);
+}
+
+ul li::marker, ol li::marker {
+  color: var(--vue-green);
+}
+
+/* 强调文字 */
+strong {
+  color: var(--vue-green-dark);
+}
+
+/* 链接样式 */
+a {
+  color: var(--vue-green);
+  border-bottom: 1px dotted rgba(66, 184, 131, 0.5);
+}
+
+a:hover {
+  color: var(--vue-green-dark);
+}
+
+/* 引用块 */
+blockquote {
+  border-left: 4px solid var(--vue-green);
+  background: rgba(66, 184, 131, 0.08);
+  padding: 12px 20px;
+  border-radius: 0 8px 8px 0;
+  color: var(--vue-gray);
+}
+
+/* 卡片效果 */
+.bg-white\/10, .bg-white\/5 {
+  background: rgba(66, 184, 131, 0.08) !important;
+  border: 1px solid rgba(66, 184, 131, 0.2);
+}
+
+/* Mermaid 图表 */
+.mermaid {
+  background: var(--vue-bg-soft);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* 渐变背景卡片 - Vue 风格 */
+.bg-gradient-to-r {
+  background: linear-gradient(90deg, rgba(66, 184, 131, 0.1), rgba(66, 211, 146, 0.1)) !important;
+}
+
+/* 页面切换动画 */
+.slidev-page-enter-active,
+.slidev-page-leave-active {
+  transition: all 0.3s ease-out;
+}
+
+.slidev-page-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.slidev-page-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
